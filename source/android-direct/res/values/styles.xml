@@ -1,0 +1,9 @@
+<resources>
+  <color name="ocean">#183948</color>
+  <style name="StudyTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:windowBackground">@color/ocean</item>
+    <item name="android:statusBarColor">@color/ocean</item>
+    <item name="android:navigationBarColor">@color/ocean</item>
+    <item name="android:windowLightStatusBar">false</item>
+  </style>
+</resources>

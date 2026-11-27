@@ -1,0 +1,470 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = "1";
+	"classes" = {
+	};
+	"objectVersion" = "56";
+	"objects" = {
+		"C649F9778B8B5A89416B4933" = {
+			"isa" = "PBXFileReference";
+			"path" = "App.swift";
+			"sourceTree" = "<group>";
+			"lastKnownFileType" = "sourcecode.swift";
+		};
+		"79B879EF1E4F397CC5FA069F" = {
+			"isa" = "PBXFileReference";
+			"path" = "StoreCoordinator.swift";
+			"sourceTree" = "<group>";
+			"lastKnownFileType" = "sourcecode.swift";
+		};
+		"CC9F69223AD03B8182EBC195" = {
+			"isa" = "PBXFileReference";
+			"path" = "InterstitialController.swift";
+			"sourceTree" = "<group>";
+			"lastKnownFileType" = "sourcecode.swift";
+		};
+		"06BC19412AE3511D5A346960" = {
+			"isa" = "PBXFileReference";
+			"path" = "Assets.xcassets";
+			"sourceTree" = "<group>";
+			"lastKnownFileType" = "folder.assetcatalog";
+		};
+		"A47A6EC17DB40BC3B21277AD" = {
+			"isa" = "PBXFileReference";
+			"path" = "index.html";
+			"sourceTree" = "<group>";
+			"lastKnownFileType" = "text.html";
+		};
+		"0D0F0622355761369C7461F5" = {
+			"isa" = "PBXFileReference";
+			"path" = "Info.plist";
+			"sourceTree" = "<group>";
+			"lastKnownFileType" = "text.plist.xml";
+		};
+		"068B82CA843B5BC1702B53A1" = {
+			"isa" = "PBXFileReference";
+			"path" = "PrivacyInfo.xcprivacy";
+			"sourceTree" = "<group>";
+			"lastKnownFileType" = "text.xml";
+		};
+		"3105F63CDCE8672B163BC17D" = {
+			"isa" = "PBXFileReference";
+			"path" = "LocalProducts.storekit";
+			"sourceTree" = "<group>";
+			"lastKnownFileType" = "text";
+		};
+		"06AB360D641B9C18A2CA3999" = {
+			"isa" = "PBXFileReference";
+			"path" = "Debug.xcconfig";
+			"sourceTree" = "<group>";
+			"lastKnownFileType" = "text.xcconfig";
+		};
+		"267B4031891E4D7C4201DBE2" = {
+			"isa" = "PBXFileReference";
+			"path" = "Release.xcconfig";
+			"sourceTree" = "<group>";
+			"lastKnownFileType" = "text.xcconfig";
+		};
+		"EFFF2053C9023501EA9172D5" = {
+			"isa" = "PBXFileReference";
+			"path" = "StoreTests.swift";
+			"sourceTree" = "<group>";
+			"lastKnownFileType" = "sourcecode.swift";
+		};
+		"48941552E257B8785306135C" = {
+			"isa" = "PBXFileReference";
+			"path" = "GameHostTests.swift";
+			"sourceTree" = "<group>";
+			"lastKnownFileType" = "sourcecode.swift";
+		};
+		"4EC803AB8C73AE00BE9832DB" = {
+			"isa" = "PBXFileReference";
+			"path" = "PenguinPaths.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = "0";
+		};
+		"9E3A3679A59023A11E252F26" = {
+			"isa" = "PBXFileReference";
+			"path" = "PenguinPathsTests.xctest";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+			"explicitFileType" = "wrapper.cfbundle";
+			"includeInIndex" = "0";
+		};
+		"AE7805B56D1DCAFAA071416F" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"4EC803AB8C73AE00BE9832DB",
+				"9E3A3679A59023A11E252F26",
+			);
+			"sourceTree" = "<group>";
+			"name" = "Products";
+		};
+		"5BA6CA76DD1BD29BBBB5547D" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"C649F9778B8B5A89416B4933",
+				"79B879EF1E4F397CC5FA069F",
+				"CC9F69223AD03B8182EBC195",
+				"A47A6EC17DB40BC3B21277AD",
+				"06BC19412AE3511D5A346960",
+				"0D0F0622355761369C7461F5",
+				"068B82CA843B5BC1702B53A1",
+			);
+			"sourceTree" = "<group>";
+			"path" = "PenguinPaths";
+		};
+		"341E6928838892729241ECD7" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"06AB360D641B9C18A2CA3999",
+				"267B4031891E4D7C4201DBE2",
+				"3105F63CDCE8672B163BC17D",
+			);
+			"sourceTree" = "<group>";
+			"path" = "Configuration";
+		};
+		"6DC4FAD667A85B8567F612FB" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"EFFF2053C9023501EA9172D5",
+				"48941552E257B8785306135C",
+			);
+			"sourceTree" = "<group>";
+			"path" = "Tests";
+		};
+		"C7175F017F0C9FDFD87241DC" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"5BA6CA76DD1BD29BBBB5547D",
+				"341E6928838892729241ECD7",
+				"6DC4FAD667A85B8567F612FB",
+				"AE7805B56D1DCAFAA071416F",
+			);
+			"sourceTree" = "<group>";
+			"name" = "Project";
+		};
+		"6245254C2999B324D410689E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "C649F9778B8B5A89416B4933";
+		};
+		"8AD9CD00DB3A29F611D7E6FE" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "79B879EF1E4F397CC5FA069F";
+		};
+		"53F443BF8BCA17186EFB7B48" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "CC9F69223AD03B8182EBC195";
+		};
+		"AB909050014D34B911DE1422" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"6245254C2999B324D410689E",
+				"8AD9CD00DB3A29F611D7E6FE",
+				"53F443BF8BCA17186EFB7B48",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"60A928CEBF33EE17313F6759" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"2A4FE15D9B45923BB7154B6B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "06BC19412AE3511D5A346960";
+		};
+		"829963AFACDE480E58C7080A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "A47A6EC17DB40BC3B21277AD";
+		};
+		"EF51FF352E1BDD9E2A25BAC8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "068B82CA843B5BC1702B53A1";
+		};
+		"090A450ADA588E57E0E65CC1" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"2A4FE15D9B45923BB7154B6B",
+				"829963AFACDE480E58C7080A",
+				"EF51FF352E1BDD9E2A25BAC8",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"F954B101DAC88C749EAD678F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "EFFF2053C9023501EA9172D5";
+		};
+		"A238256127834A0CFE7C2F1B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "48941552E257B8785306135C";
+		};
+		"52EA27C8D4C09AAD4F58ED47" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"F954B101DAC88C749EAD678F",
+				"A238256127834A0CFE7C2F1B",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"7DB4A8DB65D21E33F9FE51AE" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"F7088922951C5786EE5D9E7B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "3105F63CDCE8672B163BC17D";
+		};
+		"494C3ABB953756D852B62190" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"F7088922951C5786EE5D9E7B",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"FDD3EA28A0B1309668A442B2" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"SDKROOT" = "iphoneos";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
+				"SWIFT_VERSION" = "5.0";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"ENABLE_TESTABILITY" = "YES";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"VALIDATE_PRODUCT" = "NO";
+			};
+			"name" = "Debug";
+		};
+		"AB00255049ED0D95F2F0606D" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "PenguinPaths";
+				"PRODUCT_MODULE_NAME" = "PenguinPaths";
+				"MARKETING_VERSION" = "0.24.0";
+				"CURRENT_PROJECT_VERSION" = "24";
+				"INFOPLIST_FILE" = "PenguinPaths/Info.plist";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"SUPPORTS_MACCATALYST" = "NO";
+			};
+			"name" = "Debug";
+			"baseConfigurationReference" = "06AB360D641B9C18A2CA3999";
+		};
+		"9F313328E3791CE2DA0AD49E" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "PenguinPathsTests";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "org.example.penguinpaths.localtests";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/PenguinPaths.app/PenguinPaths";
+				"BUNDLE_LOADER" = "$(TEST_HOST)";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"SUPPORTS_MACCATALYST" = "NO";
+			};
+			"name" = "Debug";
+		};
+		"8DB23D5B0AA80A48AA651830" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"SDKROOT" = "iphoneos";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
+				"SWIFT_VERSION" = "5.0";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"ENABLE_TESTABILITY" = "NO";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "$(inherited)";
+				"VALIDATE_PRODUCT" = "YES";
+			};
+			"name" = "Release";
+		};
+		"D4A96B521F3D78469F32E0BE" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "PenguinPaths";
+				"PRODUCT_MODULE_NAME" = "PenguinPaths";
+				"MARKETING_VERSION" = "0.24.0";
+				"CURRENT_PROJECT_VERSION" = "24";
+				"INFOPLIST_FILE" = "PenguinPaths/Info.plist";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"SUPPORTS_MACCATALYST" = "NO";
+			};
+			"name" = "Release";
+			"baseConfigurationReference" = "267B4031891E4D7C4201DBE2";
+		};
+		"2EB1D08D920E42AFB68E8246" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "PenguinPathsTests";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "org.example.penguinpaths.localtests";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/PenguinPaths.app/PenguinPaths";
+				"BUNDLE_LOADER" = "$(TEST_HOST)";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"SUPPORTS_MACCATALYST" = "NO";
+			};
+			"name" = "Release";
+		};
+		"7FA7C6DD60DC323C7F3FA76C" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"AB00255049ED0D95F2F0606D",
+				"D4A96B521F3D78469F32E0BE",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"8C1A045E96B998B40533C7FF" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "7FA7C6DD60DC323C7F3FA76C";
+			"buildPhases" = (
+				"AB909050014D34B911DE1422",
+				"60A928CEBF33EE17313F6759",
+				"090A450ADA588E57E0E65CC1",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+			);
+			"name" = "PenguinPaths";
+			"productName" = "PenguinPaths";
+			"productReference" = "4EC803AB8C73AE00BE9832DB";
+			"packageProductDependencies" = (
+			);
+			"productType" = "com.apple.product-type.application";
+		};
+		"AFC71BECBBE8A35D11566674" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "244210E48437B6556980A702";
+			"proxyType" = "1";
+			"remoteGlobalIDString" = "8C1A045E96B998B40533C7FF";
+			"remoteInfo" = "PenguinPaths";
+		};
+		"0CA577FE36F4A516E157FC1D" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "8C1A045E96B998B40533C7FF";
+			"targetProxy" = "AFC71BECBBE8A35D11566674";
+		};
+		"746BC4C919BAA60F214024DA" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"9F313328E3791CE2DA0AD49E",
+				"2EB1D08D920E42AFB68E8246",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"B70E7FC58E5219C3FB7E302C" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "746BC4C919BAA60F214024DA";
+			"buildPhases" = (
+				"52EA27C8D4C09AAD4F58ED47",
+				"7DB4A8DB65D21E33F9FE51AE",
+				"494C3ABB953756D852B62190",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+				"0CA577FE36F4A516E157FC1D",
+			);
+			"name" = "PenguinPathsTests";
+			"productName" = "PenguinPathsTests";
+			"productReference" = "9E3A3679A59023A11E252F26";
+			"productType" = "com.apple.product-type.bundle.unit-test";
+		};
+		"1922B098E983995960BE56B0" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"FDD3EA28A0B1309668A442B2",
+				"8DB23D5B0AA80A48AA651830",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"244210E48437B6556980A702" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"BuildIndependentTargetsInParallel" = "YES";
+				"LastSwiftUpdateCheck" = "1600";
+				"LastUpgradeCheck" = "1600";
+				"TargetAttributes" = {
+					"8C1A045E96B998B40533C7FF" = {
+						"CreatedOnToolsVersion" = "16.0";
+						"SystemCapabilities" = {
+							"com.apple.InAppPurchase" = {
+								"enabled" = "1";
+							};
+						};
+					};
+					"B70E7FC58E5219C3FB7E302C" = {
+						"CreatedOnToolsVersion" = "16.0";
+						"TestTargetID" = "8C1A045E96B998B40533C7FF";
+					};
+				};
+			};
+			"buildConfigurationList" = "1922B098E983995960BE56B0";
+			"compatibilityVersion" = "Xcode 14.0";
+			"developmentRegion" = "en";
+			"hasScannedForEncodings" = "0";
+			"knownRegions" = (
+				"en",
+				"Base",
+			);
+			"mainGroup" = "C7175F017F0C9FDFD87241DC";
+			"packageReferences" = (
+			);
+			"productRefGroup" = "AE7805B56D1DCAFAA071416F";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = (
+				"8C1A045E96B998B40533C7FF",
+				"B70E7FC58E5219C3FB7E302C",
+			);
+		};
+	};
+	"rootObject" = "244210E48437B6556980A702";
+}

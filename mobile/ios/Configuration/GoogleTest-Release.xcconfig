@@ -1,0 +1,5 @@
+#include "Release.xcconfig"
+// Google public test identifiers.
+PUHING_ADS_ENABLED = NO
+PUHING_ADMOB_APP_ID = ca-app-pub-3940256099942544~1458002511
+PUHING_INTERSTITIAL_UNIT = 

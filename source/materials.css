@@ -1,0 +1,16 @@
+:root {
+  --sample-glacier:url("__FIELD_ART_material-glacier__");
+  --sample-basalt:url("__FIELD_ART_material-basalt__");
+  --sample-shell:url("__FIELD_ART_material-shell__");
+  --sample-steel:url("__FIELD_ART_material-steel__");
+}
+:root[data-surface="glacier"],[data-sample="glacier"] {--surface-sample:var(--sample-glacier)}
+:root[data-surface="basalt"],[data-sample="basalt"] {--surface-sample:var(--sample-basalt)}
+:root[data-surface="shell"],[data-sample="shell"] {--surface-sample:var(--sample-shell)}
+:root[data-surface="steel"],[data-sample="steel"] {--surface-sample:var(--sample-steel)}
+:root[data-surface] {--region-grain-h:var(--surface-sample);--region-grain-v:var(--surface-sample)}
+.surface-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.surface-choices button {min-width:0;display:flex;align-items:center;gap:9px;padding:6px 10px 6px 5px;border:1px solid #557c804d;border-radius:12px;background:#f4f7f2;color:#193e43;cursor:pointer;text-align:left;font:650 14px/1.18 system-ui,sans-serif}
+.surface-choices button[aria-pressed=true] {background:#dcf0ed;border:2px solid #206665;padding:5px 9px 5px 4px}
+.surface-choices button:focus-visible,.surface-lab button:focus-visible {outline:3px solid #cf8232;outline-offset:2px}
+.surface-swatch {flex:none;width:42px;height:42px;display:block;border-radius:8px;background:var(--surface-sample) center/100% no-repeat,var(--img-ice_plain) center/cover}

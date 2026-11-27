@@ -1,0 +1,6 @@
+// Replace the example bundle identifier only for your own registered app.
+PRODUCT_BUNDLE_IDENTIFIER = org.example.penguinpaths.local
+PUHING_REMOVE_ADS_PRODUCT =
+PUHING_ADS_ENABLED = NO
+PUHING_ADMOB_APP_ID =
+PUHING_INTERSTITIAL_UNIT =

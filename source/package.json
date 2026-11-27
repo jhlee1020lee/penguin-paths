@@ -1,0 +1,9 @@
+{
+  "name": "penguin-paths-web",
+  "version": "24.0.0",
+  "private": true,
+  "dependencies": {
+    "acorn": "8.15.0",
+    "esbuild": "0.25.12"
+  }
+}

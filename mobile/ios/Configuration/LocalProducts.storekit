@@ -1,0 +1,32 @@
+{
+  "identifier": "ACE2D8A7",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "0.99",
+      "familyShareable": false,
+      "internalID": "20A912F4",
+      "localizations": [
+        {
+          "description": "Remove between-stage ads in this local StoreKit test.",
+          "displayName": "Remove ads",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "test.penguinpaths.removeads",
+      "referenceName": "Local ad removal",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_billingGracePeriodEnabled": false,
+    "_renewalBillingIssuesEnabled": false,
+    "_storefront": "USA",
+    "_timeRate": 0
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 2,
+    "minor": 0
+  }
+}

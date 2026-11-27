@@ -1,0 +1,35 @@
+plugins { id 'com.android.application' }
+
+def stringLiteral = { value -> groovy.json.JsonOutput.toJson(value.toString()) }
+android {
+    namespace 'dev.puhinggames.penguinpaths.storetest'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'dev.puhinggames.penguinpaths.storetest'
+        minSdk 26
+        targetSdk 35
+        versionCode 24
+        versionName '24-test'
+    }
+    buildFeatures { buildConfig = true }
+    buildTypes {
+        debug {
+            buildConfigField 'boolean', 'TEST_ADS', project.findProperty('officialTestAds') == 'true' ? 'true' : 'false'
+            buildConfigField 'String', 'TEST_PRODUCT', stringLiteral(project.findProperty('playTestProduct') ?: '')
+            buildConfigField 'String', 'PLAY_PUBLIC_KEY', stringLiteral(project.findProperty('playTestPublicKey') ?: '')
+        }
+        release {
+            buildConfigField 'boolean', 'TEST_ADS', 'false'
+            buildConfigField 'String', 'TEST_PRODUCT', '""'
+            buildConfigField 'String', 'PLAY_PUBLIC_KEY', '""'
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { abortOnError true }
+}
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+    implementation 'com.android.billingclient:billing:8.2.1'
+    implementation 'com.google.android.gms:play-services-ads:24.7.0'
+    implementation 'com.google.android.ump:user-messaging-platform:4.0.0'
+}

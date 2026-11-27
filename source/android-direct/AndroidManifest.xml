@@ -1,0 +1,18 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          package="dev.penguinpaths.uistudy"
+          android:versionCode="24" android:versionName="24.0">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <queries><intent><action android:name="android.intent.action.VIEW" /><category android:name="android.intent.category.BROWSABLE" /><data android:scheme="http" /></intent></queries>
+  <application android:label="Penguin Paths" android:icon="@mipmap/study"
+               android:allowBackup="false" android:usesCleartextTraffic="false"
+               android:enableOnBackInvokedCallback="false" android:theme="@style/StudyTheme">
+    <activity android:name=".StudyActivity" android:exported="true"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize|keyboardHidden">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+  </application>
+</manifest>
